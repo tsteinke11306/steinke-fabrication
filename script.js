@@ -18,7 +18,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         e.preventDefault();
         const target = document.querySelector(this.getAttribute('href'));
         if (target) {
-            const headerOffset = 80;
+            const headerOffset = 72;
             const elementPosition = target.getBoundingClientRect().top;
             const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
             window.scrollTo({
@@ -29,13 +29,13 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Navbar background change on scroll
+// Navbar scroll effect
 const navbar = document.querySelector('.navbar');
 window.addEventListener('scroll', () => {
     if (window.pageYOffset > 50) {
-        navbar.style.boxShadow = '0 4px 6px -1px rgba(0, 0, 0, 0.1)';
+        navbar.style.borderBottomColor = 'rgba(70, 130, 180, 0.25)';
     } else {
-        navbar.style.boxShadow = 'none';
+        navbar.style.borderBottomColor = 'rgba(70, 130, 180, 0.15)';
     }
 });
 
@@ -51,8 +51,8 @@ const observer = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.section').forEach(section => {
     section.style.opacity = '0';
-    section.style.transform = 'translateY(20px)';
-    section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    section.style.transform = 'translateY(24px)';
+    section.style.transition = 'opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1), transform 0.5s cubic-bezier(0.4, 0, 0.2, 1)';
     observer.observe(section);
 });
 
@@ -89,7 +89,7 @@ if (contactForm) {
 
         const submitBtn = contactForm.querySelector('button[type="submit"]');
         const originalText = submitBtn.textContent;
-        submitBtn.textContent = 'Sending...';
+        submitBtn.textContent = 'SENDING...';
         submitBtn.disabled = true;
 
         try {
@@ -134,8 +134,3 @@ window.addEventListener('scroll', () => {
         }
     });
 });
-
-// Add CSS for active nav link
-const style = document.createElement('style');
-style.textContent = `.nav-link.active { color: var(--primary-color); }`;
-document.head.appendChild(style);

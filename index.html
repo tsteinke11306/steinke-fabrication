@@ -26,13 +26,16 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
-            <a href="#" class="nav-logo">SF</a>
+            <a href="#" class="nav-logo">
+                <span class="logo-mark">⬡</span>
+                <span class="logo-text">STEINKE</span>
+            </a>
             <button class="nav-toggle" aria-label="Toggle navigation">
                 <span></span>
                 <span></span>
@@ -51,17 +54,21 @@
 
     <!-- Hero Section -->
     <header class="hero">
+        <div class="hero-grid"></div>
         <div class="container">
             <div class="hero-badge">
                 <span class="badge-dot"></span>
-                Now Accepting New Orders
+                NOW ACCEPTING NEW ORDERS
             </div>
-            <h1 class="hero-title">Steinke Fabrication</h1>
-            <p class="hero-subtitle">Precision 3D-Printed Parts</p>
+            <h1 class="hero-title">
+                <span class="hero-line">STEINKE</span>
+                <span class="hero-line accent">FABRICATION</span>
+            </h1>
+            <p class="hero-subtitle">Precision 3D-Printed Parts for Agricultural Equipment</p>
             <p class="hero-description">OEM-quality replacement parts at a fraction of the cost. Designed and printed in McBain, Michigan.</p>
             <div class="hero-actions">
                 <a href="#contact" class="btn btn-primary">Request a Quote</a>
-                <a href="tel:2314296512" class="btn btn-outline">(231) 429-6512</a>
+                <a href="tel:2314296512" class="btn btn-ghost">(231) 429-6512</a>
             </div>
         </div>
     </header>
@@ -69,12 +76,29 @@
     <!-- About Section -->
     <section id="about" class="section">
         <div class="container">
-            <h2 class="section-title">About Steinke Fabrication</h2>
+            <div class="section-header">
+                <span class="section-tag">01</span>
+                <h2 class="section-title">About</h2>
+            </div>
             <div class="about-content">
                 <div class="about-text">
                     <p>Steinke Fabrication is a small-batch 3D printing shop based in <strong>McBain, Michigan</strong>, specializing in custom replacement parts for dairy and agricultural equipment.</p>
                     <p>It started simply — a local dairy farmer needed parlor chain bushings and didn't want to pay OEM prices. One part led to another, and word got around. Now we design and print precision parts that hold up to real farm conditions, at prices that make sense.</p>
                     <p>We're not limited to one type of part. If you need something made — a bracket, a bushing, a custom fitting — we'll design it, print it, and make sure it works. <strong>If it can be printed, we can make it.</strong></p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">50-70%</span>
+                        <span class="stat-label">Savings vs OEM</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">LOCAL</span>
+                        <span class="stat-label">McBain, MI</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">ANY</span>
+                        <span class="stat-label">Part. Any Time.</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -83,25 +107,36 @@
     <!-- Services Section -->
     <section id="services" class="section section-alt">
         <div class="container">
-            <h2 class="section-title">What We Make</h2>
+            <div class="section-header">
+                <span class="section-tag">02</span>
+                <h2 class="section-title">What We Make</h2>
+            </div>
             <div class="services-grid">
                 <div class="service-card">
-                    <div class="service-icon">⚙️</div>
+                    <div class="service-icon-wrap">
+                        <span class="service-icon">⚙</span>
+                    </div>
                     <h3>Parlor Chain Bushings</h3>
                     <p>Durable replacement bushings for dairy milking parlor chain systems. Precision-fit to OEM specs at a fraction of the price.</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">🔧</div>
+                    <div class="service-icon-wrap">
+                        <span class="service-icon">🔧</span>
+                    </div>
                     <h3>Custom Replacement Parts</h3>
                     <p>Broken bracket, worn fitting, discontinued part? We can reverse-engineer and print what you need.</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">📐</div>
+                    <div class="service-icon-wrap">
+                        <span class="service-icon">📐</span>
+                    </div>
                     <h3>Custom Design</h3>
                     <p>Have an idea but no part to copy? We'll work with you to design a solution from scratch, then print it.</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">🏭</div>
+                    <div class="service-icon-wrap">
+                        <span class="service-icon">🏭</span>
+                    </div>
                     <h3>Agricultural Equipment</h3>
                     <p>Parts for tractors, implements, feed systems, and more. If it's plastic and it broke, we can probably replace it.</p>
                 </div>
@@ -112,7 +147,10 @@
     <!-- Why Us Section -->
     <section id="why" class="section">
         <div class="container">
-            <h2 class="section-title">Why Steinke Fabrication?</h2>
+            <div class="section-header">
+                <span class="section-tag">03</span>
+                <h2 class="section-title">Why Steinke Fabrication</h2>
+            </div>
             <div class="why-grid">
                 <div class="why-card">
                     <div class="why-number">50-70%</div>
@@ -120,18 +158,18 @@
                     <p class="why-desc">Our parts cost a fraction of what you'd pay from the original manufacturer, with no compromise on fit or durability.</p>
                 </div>
                 <div class="why-card">
-                    <div class="why-number">→</div>
-                    <p class="why-label">Fast Turnaround</p>
+                    <div class="why-number">FAST</div>
+                    <p class="why-label">Turnaround</p>
                     <p class="why-desc">Local means fast. No waiting on backorders from across the country. We print and deliver.</p>
                 </div>
                 <div class="why-card">
-                    <div class="why-number">∞</div>
-                    <p class="why-label">Any Part, Any Time</p>
+                    <div class="why-number">ANY</div>
+                    <p class="why-label">Part, Any Time</p>
                     <p class="why-desc">Not locked into one product line. Need something new? We'll design it. Discontinued part? We'll reproduce it.</p>
                 </div>
                 <div class="why-card">
-                    <div class="why-number">🤝</div>
-                    <p class="why-label">Built on Trust</p>
+                    <div class="why-number">TRUST</div>
+                    <p class="why-label">Built On</p>
                     <p class="why-desc">Every part started with a handshake and a conversation. We stand behind what we make.</p>
                 </div>
             </div>
@@ -141,7 +179,10 @@
     <!-- Testimonials Section -->
     <section id="testimonials" class="section section-alt">
         <div class="container">
-            <h2 class="section-title">What Farmers Say</h2>
+            <div class="section-header">
+                <span class="section-tag">04</span>
+                <h2 class="section-title">What Farmers Say</h2>
+            </div>
             <div class="testimonials-grid">
                 <div class="testimonial-card">
                     <div class="testimonial-stars">★★★★★</div>
@@ -173,12 +214,15 @@
     <!-- FAQ Section -->
     <section id="faq" class="section">
         <div class="container">
-            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="section-header">
+                <span class="section-tag">05</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
             <div class="faq-list">
                 <div class="faq-item">
                     <button class="faq-question" aria-expanded="false">
                         Will 3D-printed parts hold up to farm use?
-                        <span class="faq-chevron">▸</span>
+                        <span class="faq-chevron">+</span>
                     </button>
                     <div class="faq-answer">
                         <p>Yes. We use industrial-grade filaments selected for the job — wear-resistant, impact-tough, and chemical-resistant materials. Our parlor bushings have been running through full milking seasons with no issues.</p>
@@ -187,7 +231,7 @@
                 <div class="faq-item">
                     <button class="faq-question" aria-expanded="false">
                         How much can I save vs. OEM?
-                        <span class="faq-chevron">▸</span>
+                        <span class="faq-chevron">+</span>
                     </button>
                     <div class="faq-answer">
                         <p>Typically 50-70% off OEM pricing, depending on the part. OEMs often mark up simple plastic components significantly — we cut that out entirely.</p>
@@ -196,7 +240,7 @@
                 <div class="faq-item">
                     <button class="faq-question" aria-expanded="false">
                         Can you make parts that aren't bushings?
-                        <span class="faq-chevron">▸</span>
+                        <span class="faq-chevron">+</span>
                     </button>
                     <div class="faq-answer">
                         <p>Absolutely. Bushings are where we started, but we're a fabrication shop — brackets, housings, fittings, covers, gears, custom jigs… if it can be 3D printed, we can make it. Send us what you need and we'll figure it out.</p>
@@ -205,7 +249,7 @@
                 <div class="faq-item">
                     <button class="faq-question" aria-expanded="false">
                         How do I order?
-                        <span class="faq-chevron">▸</span>
+                        <span class="faq-chevron">+</span>
                     </button>
                     <div class="faq-answer">
                         <p>Call us at <a href="tel:2314296512">(231) 429-6512</a> or use the <a href="#contact">contact form</a>. Tell us what you need — a part number, a photo, a broken piece, or just an idea — and we'll get back to you with a quote.</p>
@@ -214,7 +258,7 @@
                 <div class="faq-item">
                     <button class="faq-question" aria-expanded="false">
                         Do you ship or is it local pickup only?
-                        <span class="faq-chevron">▸</span>
+                        <span class="faq-chevron">+</span>
                     </button>
                     <div class="faq-answer">
                         <p>We're based in McBain and currently serve the surrounding area. Shipping can be arranged — just ask when you reach out.</p>
@@ -223,7 +267,7 @@
                 <div class="faq-item">
                     <button class="faq-question" aria-expanded="false">
                         What if the part doesn't fit?
-                        <span class="faq-chevron">▸</span>
+                        <span class="faq-chevron">+</span>
                     </button>
                     <div class="faq-answer">
                         <p>We work with you to get it right. If there's a fit issue, we'll adjust and reprint. Your satisfaction matters more than a quick sale.</p>
@@ -236,7 +280,10 @@
     <!-- Contact Section -->
     <section id="contact" class="section section-alt">
         <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
+            <div class="section-header">
+                <span class="section-tag">06</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
             <div class="contact-content">
                 <div class="contact-info">
                     <h3>Let's Talk Parts</h3>
@@ -289,8 +336,14 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 Steinke Fabrication. All rights reserved.</p>
-            <p class="footer-sub">McBain, Michigan</p>
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-mark">⬡</span>
+                    <span class="logo-text">STEINKE FABRICATION</span>
+                </div>
+                <p>&copy; 2026 Steinke Fabrication. All rights reserved.</p>
+                <p class="footer-sub">McBain, Michigan</p>
+            </div>
         </div>
     </footer>
 
